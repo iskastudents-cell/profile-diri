@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miqdad Personal Portfolio | Creative Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        @media (prefers-color-scheme: dark) {
+            .glass {
+                background: rgba(15, 23, 42, 0.8);
+                border: 1px solid rgba(255, 255, 255, 0.05);
+            }
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #4f46e5, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tighter gradient-text">PORTFOLIO.</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-indigo-600 transition">Tentang</a>
+                <a href="#services" class="hover:text-indigo-600 transition">Layanan</a>
+                <a href="#projects" class="hover:text-indigo-600 transition">Proyek</a>
+                <a href="#contact" class="px-4 py-2 bg-indigo-600 text-white rounded-full hover:bg-indigo-700 transition">Kontak Saya</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" class="md:hidden p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-white dark:bg-slate-950 flex flex-col items-center justify-center space-y-8 text-2xl font-bold">
+        <a href="#about" class="mobile-link">Tentang</a>
+        <a href="#services" class="mobile-link">Layanan</a>
+        <a href="#projects" class="mobile-link">Proyek</a>
+        <a href="#contact" class="mobile-link text-indigo-600">Kontak</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 px-6 overflow-hidden">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="inline-block px-4 py-1.5 bg-indigo-100 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 text-sm font-semibold rounded-full">
+                    Tersedia untuk proyek baru
+                </span>
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+                    Membangun Pengalaman <span class="gradient-text">Digital</span> yang Luar Biasa.
+                </h1>
+                <p class="text-lg text-slate-600 dark:text-slate-400 max-w-lg leading-relaxed">
+                    Halo, saya <strong>Miqdad</strong>. Seorang pengembang web dan desainer UI/UX yang fokus pada pembuatan solusi yang fungsional dan indah.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#projects" class="px-8 py-4 bg-slate-900 dark:bg-white dark:text-slate-900 text-white font-bold rounded-2xl hover:scale-105 transition transform">
+                        Lihat Proyek
+                    </a>
+                    <a href="#contact" class="px-8 py-4 border border-slate-300 dark:border-slate-700 font-bold rounded-2xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="w-full aspect-square bg-gradient-to-tr from-indigo-500 to-purple-500 rounded-3xl rotate-3 absolute -z-10 blur-2xl opacity-20"></div>
+                <div class="w-full aspect-square bg-slate-200 dark:bg-slate-800 rounded-3xl overflow-hidden border-8 border-white dark:border-slate-900 shadow-2xl">
+                    <div class="w-full h-full flex items-center justify-center text-slate-400">
+                        <!-- Placeholder for user image -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-32 w-32 opacity-20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white dark:bg-slate-900/50">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-8">
+            <h2 class="text-3xl font-bold">Tentang Saya</h2>
+            <p class="text-xl text-slate-600 dark:text-slate-400 leading-relaxed">
+                Saya memiliki pengalaman lebih dari 5 tahun dalam industri teknologi. Saya percaya bahwa desain yang baik bukan hanya tentang bagaimana sesuatu terlihat, tetapi bagaimana ia bekerja. Saya membantu bisnis mentransformasikan ide mereka menjadi produk digital yang sukses.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-8">
+                <div class="p-6 bg-slate-50 dark:bg-slate-800 rounded-2xl">
+                    <div class="text-3xl font-bold gradient-text">5+</div>
+                    <div class="text-sm text-slate-500">Tahun Pengalaman</div>
+                </div>
+                <div class="p-6 bg-slate-50 dark:bg-slate-800 rounded-2xl">
+                    <div class="text-3xl font-bold gradient-text">50+</div>
+                    <div class="text-sm text-slate-500">Proyek Selesai</div>
+                </div>
+                <div class="p-6 bg-slate-50 dark:bg-slate-800 rounded-2xl">
+                    <div class="text-3xl font-bold gradient-text">30+</div>
+                    <div class="text-sm text-slate-500">Klien Puas</div>
+                </div>
+                <div class="p-6 bg-slate-50 dark:bg-slate-800 rounded-2xl">
+                    <div class="text-3xl font-bold gradient-text">12</div>
+                    <div class="text-sm text-slate-500">Penghargaan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 space-y-4">
+                <h2 class="text-4xl font-bold">Apa yang Saya Lakukan?</h2>
+                <p class="text-slate-500">Layanan terbaik untuk kebutuhan bisnis Anda.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl hover:border-indigo-500 transition-all group">
+                    <div class="w-14 h-14 bg-indigo-50 dark:bg-indigo-900/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 21l-1 1h8l-1-1-.75-4M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Web Development</h3>
+                    <p class="text-slate-500 dark:text-slate-400">Membangun website yang cepat, aman, dan SEO-friendly menggunakan teknologi modern.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl hover:border-indigo-500 transition-all group">
+                    <div class="w-14 h-14 bg-purple-50 dark:bg-purple-900/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">UI/UX Design</h3>
+                    <p class="text-slate-500 dark:text-slate-400">Desain antarmuka pengguna yang intuitif dan menarik untuk meningkatkan retensi pengguna.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl hover:border-indigo-500 transition-all group">
+                    <div class="w-14 h-14 bg-pink-50 dark:bg-pink-900/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Mobile Apps</h3>
+                    <p class="text-slate-500 dark:text-slate-400">Pengembangan aplikasi mobile lintas platform (iOS & Android) yang berperforma tinggi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-24 px-6 bg-slate-100 dark:bg-slate-900/20">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div class="space-y-4">
+                    <h2 class="text-4xl font-bold">Proyek Terpilih</h2>
+                    <p class="text-slate-500">Beberapa karya terbaik yang telah saya selesaikan.</p>
+                </div>
+                <button class="text-indigo-600 font-bold flex items-center gap-2 hover:gap-4 transition-all">
+                    Lihat Semua Proyek 
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Project 1 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl bg-slate-200 dark:bg-slate-800 aspect-video mb-6">
+                        <div class="absolute inset-0 bg-indigo-600/10 group-hover:bg-indigo-600/0 transition duration-500"></div>
+                        <div class="flex items-center justify-center h-full text-slate-400 italic">Pratinjau Proyek 1</div>
+                    </div>
+                    <h4 class="text-2xl font-bold group-hover:text-indigo-600 transition">E-Commerce Redesign</h4>
+                    <p class="text-slate-500">Web Design • 2023</p>
+                </div>
+                <!-- Project 2 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-3xl bg-slate-200 dark:bg-slate-800 aspect-video mb-6">
+                        <div class="absolute inset-0 bg-purple-600/10 group-hover:bg-purple-600/0 transition duration-500"></div>
+                        <div class="flex items-center justify-center h-full text-slate-400 italic">Pratinjau Proyek 2</div>
+                    </div>
+                    <h4 class="text-2xl font-bold group-hover:text-purple-600 transition">Fintech Mobile App</h4>
+                    <p class="text-slate-500">Mobile Dev • 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto glass p-8 md:p-16 rounded-[40px] shadow-xl">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">Mari Berkolaborasi!</h2>
+                <p class="text-slate-500">Punya ide proyek? Mari kita bicarakan.</p>
+            </div>
+            
+            <form id="contactForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-sm font-semibold ml-2">Nama Lengkap</label>
+                        <input type="text" placeholder="John Doe" class="w-full px-6 py-4 bg-slate-100 dark:bg-slate-800 rounded-2xl outline-none focus:ring-2 focus:ring-indigo-500 transition" required>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-semibold ml-2">Email</label>
+                        <input type="email" placeholder="john@example.com" class="w-full px-6 py-4 bg-slate-100 dark:bg-slate-800 rounded-2xl outline-none focus:ring-2 focus:ring-indigo-500 transition" required>
+                    </div>
+                </div>
+                <div class="space-y-2">
+                    <label class="text-sm font-semibold ml-2">Pesan</label>
+                    <textarea rows="4" placeholder="Apa yang bisa saya bantu?" class="w-full px-6 py-4 bg-slate-100 dark:bg-slate-800 rounded-2xl outline-none focus:ring-2 focus:ring-indigo-500 transition" required></textarea>
+                </div>
+                <button type="submit" class="w-full py-5 bg-indigo-600 text-white font-bold rounded-2xl hover:bg-indigo-700 hover:shadow-lg transition transform hover:-translate-y-1">
+                    Kirim Pesan Sekarang
+                </button>
+            </form>
+            
+            <div id="successMessage" class="hidden mt-8 p-6 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 rounded-2xl text-center font-semibold">
+                Terima kasih! Pesan Anda telah berhasil dikirim.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-200 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <a href="#" class="text-2xl font-bold gradient-text">PORTFOLIO.</a>
+                <p class="text-slate-500 mt-2">© 2024 Miqdad. Dibuat dengan ❤️</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-indigo-600 hover:text-white transition">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                </a>
+                <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 hover:bg-indigo-600 hover:text-white transition">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849s-.011 3.584-.069 4.849c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.849-.07c-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849s.012-3.584.07-4.849c.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.058-1.281.072-1.689.072-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.058-1.689-.072-4.948-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            document.body.classList.toggle('overflow-hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            });
+        });
+
+        // Contact Form Logic
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Animasi tombol saat submit
+            const btn = contactForm.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = "Mengirim...";
+            btn.disabled = true;
+
+            setTimeout(() => {
+                contactForm.reset();
+                contactForm.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+                
+                // Reset setelah beberapa detik (opsional)
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                    contactForm.classList.remove('hidden');
+                    btn.innerText = originalText;
+                    btn.disabled = false;
+                }, 5000);
+            }, 1500);
+        });
+
+        // Reveal animations on scroll (simple observer)
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
